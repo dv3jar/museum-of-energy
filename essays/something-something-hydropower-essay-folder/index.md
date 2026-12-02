@@ -39,14 +39,14 @@ For this exhibit in the History of Energy, I have chosen to display the late-and
 [^2]: Hansen, Roger D., *Water Wheels* (WaterHistory.org).
 ## The Evolution of the Waterwheel in the Modern Day
 
-copypasted 500 word blurb on nuclear turbines, make side reference to "nuclear power is steam power but different lololol"
-
 {% include images/figure.html
   image-path="images/nucelar_cycle_diagram.png"
   image-width="55%"
   alt-text="A diagram depicting a standard nuclear steam power cycle, with emphasis on the central turbine."
   caption="A diagram depicting a standard nuclear steam power cycle, with emphasis on the central turbine. [LibreTexts Biology](https://www.energy.gov/sites/default/files/styles/full_article_width/public/2019/02/f59/Pressurized_Water_Reactor%201200%20x%20900-01_0.png?itok=0i6xJIWK), open access."
 %}
+
+copypasted 500 word blurb on nuclear turbines, make side reference to "nuclear power is steam power but different lololol"
 
 ## This is a section header - replace this text with a section title for your web essay
 
@@ -61,3 +61,4 @@ Add as many sections as your webpage essay needs. Delete the ones it does not.
 ## Bibliography
 
 - Author. *Title*. Publisher, Year.
+- Hansen, Roger D. *Water Wheel*. WaterHistory.org. https://www.waterhistory.org/histories/waterwheels/
