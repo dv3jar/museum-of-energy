@@ -34,9 +34,9 @@ Hydropower may be one of the lesser-discussed forms of energy production, but wi
 
 For this exhibit in the History of Energy, I have chosen to display the late-and-great, tried-and-true Waterwheel, often used in traditional watermills. The waterwheel harnessed the kinetic energies from local bodies of water flowing downstream into the wheel’s large buckets or paddles to operate simple gear-based mechanisms, such as simple grain mills and pulley systems. The waterwheel was right alongside firewood and coal as far as where it’s placed in the greater history of energy, due to how intuitive the concept is. All that is required to accomplish the work of at least ten or so men was a large wheel, some gear systems, and a stream or river. As stated earlier, waterwheels were integral to early grain processing industries, particularly those situated in more fertile areas of the world, such as the Nile river in Egypt, the Yangtze River in China, and various Mediterranean civilizations, among others. Ancient waterwheels, such as the one depicted above, were often made of wood because of its ease of being turned forward by water due to its buoyancy. These waterwheels were often integrated into large mechanisms often used in industry, akin to how factories in the modern day use their various methods and sources of power to accomplish various jobs. The most interesting of these (in my humble opinion) is automated dams developed in medieval Europe. These dams functioned with a simple mechanism: when the tides would kick up, the motion from said tides would spur on a mechanism that opened floodgates to onboarding water, which would close when the tides would settle back down.[^1] This allowed for the creation of water reservoirs that would be used to power watermills that may have been farther from the water’s origin point. In addition to grain processing, watermills also helped propel the advancement of coal mining and processing due to their uses in quarries with the technology. The wheels would move a series of pistons that would automatically crush rocks into more easily useable and containable material.[^2] Watermills in the modern day are not nearly as used due to existing technological advancements with things such as grid-based power, which eliminated the spatial requirement of needing a body of flowing water, as well as general innovations in every other aspect of electrification. Its influence, however, still holds true in the realm of modern technology. Systems such as the combustion engine, geothermal power, and many instances of turbines being used in electrical systems all hold some manner of heritage to their ancient kinetic ancestor. Without watermills and waterwheels setting the precedent for rudimentary machines and power production, much of the current advancements would likely have been stifled for hundreds of years than what they currently are. This evolution in the modern era, however, is just as storied as the development of the waterwheel itself.
 
-[^1]: Hansen, Roger D., *Water Wheels* (WaterHistory.org).
+[^1]: Hansen, Roger D., *Water Wheels.* (WaterHistory.org)
 
-[^2]: Hansen, Roger D., *Water Wheels* (WaterHistory.org).
+[^2]: Hansen, Roger D., *Water Wheels.* (WaterHistory.org)
 ## The Evolution of the Waterwheel in the Modern Day
 
 {% include images/figure.html
@@ -46,19 +46,43 @@ For this exhibit in the History of Energy, I have chosen to display the late-and
   caption="A diagram depicting a standard nuclear steam power cycle, with emphasis on the central turbine. [LibreTexts Biology](https://www.energy.gov/sites/default/files/styles/full_article_width/public/2019/02/f59/Pressurized_Water_Reactor%201200%20x%20900-01_0.png?itok=0i6xJIWK), open access."
 %}
 
-copypasted 500 word blurb on nuclear turbines, make side reference to "nuclear power is steam power but different lololol"
+In more recent times, the waterwheel is still used but as a component within a greater system. For example, Nuclear Power utilizes nuclear energy emission to heat water, which creates kinetic steam that pushes smaller turbines (arguable derivatives of the water wheel’s design ancestry) to produce energy en masse, as depicted in the diagram above. Many similar systems exist in other forms of electrical production, as kinetic energy in one of the most consistent forms of energy production aside from electricity itself (which, in of itself, can be argued as the kinetic energies between electrons changing charges in atoms). Another that comes to mind is Geothermal power, which uses gases within the innards of our Earth’s crust to heat up water to move turbines connected to power grids. A form of more traditional water-based power production is the modern day implementation of hydroelectric dam systems, such as the ever great Hoover Dam in Nevada. This technology is overall an improvement on the original principles and designs of traditional water wheel technology, but on a much, MUCH grander scale. The process still utilizes kinetic energy of downstream waterflow, but uses dams to keep production consistent on a larger scale. The water wheels at play in most (usually state) operations of this scale are also much larger renditions of those seen in simple mills and pre-industrial processing plants, as they move more water to produce more joules (the unit of measurement that measures the kinetic energy of mechanical reactions) that will in turn produce more watts of electricity for the grids it is connected to. According to the US Department of Energy, there are two factors necessary for the production of substantial and consistent energy: the water’s flow within a given body of water, and a “head”. A head is the change in elevation between the water’s origin point and when it enters a hydroelectric system. [^3] Water flow innately boosts the kinetic energy produced through the rotation of the turbines, but without an exceptionally large head, the energy that would be produced would most certainly be inadequate for grid-based electrical production en masse. This principle of a “head” is why the Hoover Dam is so monumental in scale; that height is what makes the energy produced so substantial that it powers three entire US states. It also stands to reason that much of many modern electrical productions that use turbines can be argued to be very (and I mean VERY) loose applications of the original basic principles of hydroelectric power, namely the use of kinetic energy. These other methods utilize the kinetic energy of some manner of reaction (more often than not, the heating of water to create steam that feeds into a turbine, similarly to the kinds of methods as seen in the diagram of nuclear power production seen above. Much as most energy has continued its greater tale of storied evolution across ages, so too has hydropower. IT was the first to change and is very likely to not ever leave its place as constant.
 
-## This is a section header - replace this text with a section title for your web essay
+[^3]: Dept. of Energy, US. *How Hydropower Works*. (The United States Department of Energy, 2026.)
+
+## Why Hydroelectricity? and What I Took From This Course
+
+{% include images/figure.html
+  image-path="images/printed-wheel-3.jpg"
+  image-width="55%"
+  alt-text="An image of a 3D printed water wheel from its right side."
+  caption="Turnaround images of my 3D print of a water wheel. Self-sourced, open access."
+%}
 
 This is sample text that you will replace. Please note that, depending on the complexity of your object, the 3D printing can take any where from 6 hours-48 hours. The submission of the physical object that you printed, an image of which will be uploaded on the website, with an accompanying text of 1000-1200 words will be considered to be the final submission. 
 
-{% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
+{% include images/figure.html
+  image-path="images/printed-wheel-2.jpg"
+  image-width="55%"
+  alt-text="An image of a 3D printed water wheel from its front."
+  caption="Turnaround images of my 3D print of a water wheel. Self-sourced, open access."
+%}
 
-Add as many sections as your webpage essay needs. Delete the ones it does not.
+more text here wow
+
+{% include images/figure.html
+  image-path="images/printed-wheel-1.jpg"
+  image-width="55%"
+  alt-text="An image of a 3D printed water wheel from its left side."
+  caption="Turnaround images of my 3D print of a water wheel. Self-sourced, open access."
+%}
+
+and then a final bit of text here with a conclusion
 
 ---
 
 ## Bibliography
 
-- Author. *Title*. Publisher, Year.
+- Dept. of Energy, US. *How Hydropower Works*. The United States Department of Energy, March 5th 2026. https://www.energy.gov/cmei/water/how-hydropower-works
 - Hansen, Roger D. *Water Wheel*. WaterHistory.org. https://www.waterhistory.org/histories/waterwheels/
+- Special thanks to the Amouranth studio.
