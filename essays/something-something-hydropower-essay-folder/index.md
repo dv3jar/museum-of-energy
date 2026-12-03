@@ -68,7 +68,7 @@ As a resident of a desert, I have been denied conventional water experiences for
   caption="Turnaround images of my 3D print of a water wheel. Self-sourced, open access."
 %}
 
-more text here wow
+It is within this industry where that interest in hydropower has always stemmed from. Even coal, for all the innovations it has bred in the world of electrification and industry, generates electricity by burning so steam will turn a turbine. That essential idea of the conversion of kinetic energy into electrical energy is where much of the fundamentals of electricity generation lie, and the water wheel was ground zero. It is only logical that most forms of electricity would take from its example. This is also the basis on hydropower’s continued existence as an energy production medium as well. From how well it fares in areas with little sources of energy production (such as lack of geothermal gas pockets, coal reserves, etc.) to the universal presence of water in nigh any conventional civilization, hydropower is here to stay.
 
 {% include images/figure.html
   image-path="images/printed-wheel-1.jpg"
@@ -77,7 +77,8 @@ more text here wow
   caption="Turnaround images of my 3D print of a water wheel. Self-sourced, open access."
 %}
 
-and then a final bit of text here with a conclusion
+This course, on the whole, was enlightening. Some things were new, but just as many were things I had already known. The real kicker, though, is that the class put a new perspective on much of the worldly things I already had known. The emphasis placed on how electrification evolved alongside civilization (as well as how light tied into cultures and motivations for cultures) was really one of those things that made the whole thing kinda stick to me. I find these kinds of linkages between ideas and perspectives to be fascinating. The multitude of angles that history can be approached with is one of the most interesting things not only when it comes to analyzing historical events (the usage of streetlights as a form of indirect policing was SUPER interesting!!), but also when it comes to understanding people as a whole as well.
+
 
 ---
 
